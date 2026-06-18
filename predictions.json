@@ -1,0 +1,120 @@
+{
+    "predictions": [
+        {
+            "id": "q01",
+            "answer": "I am sorry, but I don't have that information in my knowledge base."
+        },
+        {
+            "id": "q02",
+            "answer": "According to the provided context (Source: products\\nova_laptop_pro.md), the Base configuration of the Nova Laptop Pro 14 costs $1,799."
+        },
+        {
+            "id": "q03",
+            "answer": "The Nova Earbuds 2 supports the NovaLossless codec. (source: products\\nova_earbuds.md)"
+        },
+        {
+            "id": "q04",
+            "answer": "I am sorry, but I don't have that information in my knowledge base."
+        },
+        {
+            "id": "q05",
+            "answer": "Standard shipping within the continental US takes **3-5 business days** (source: faqs\\shipping.md). Additionally, standard shipping is free on orders over $50; otherwise, it costs $5.99 (source: faqs\\shipping.md)."
+        },
+        {
+            "id": "q06",
+            "answer": "Yes, according to our returns policy (source: faqs\\returns.md), \"Earbuds and earphones, once the seal has been broken\" are non-returnable items. This is due to hygiene reasons."
+        },
+        {
+            "id": "q07",
+            "answer": "I am sorry, but I don't have that information in my knowledge base."
+        },
+        {
+            "id": "q08",
+            "answer": "The return window for NovaCare+ members is extended to **45 days**. (source: policies\\return_policy.md#1)"
+        },
+        {
+            "id": "q09",
+            "answer": "According to the context, NovaCare+ must be purchased **within 60 days** of the original product purchase."
+        },
+        {
+            "id": "q10",
+            "answer": "According to the provided context, in the event of a data breach affecting your personal data, TechNova will notify you within **72 hours**. (source: policies\\privacy_policy.md#7)"
+        },
+        {
+            "id": "q11",
+            "answer": "According to the context, a battery that falls below **80% of original capacity** within the warranty period (verified by TechNova diagnostic tools) is covered under the warranty. Since your battery holds 75% capacity, which is less than 80%, it does not qualify for a warranty replacement.\n\n(source: policies\\warranty_policy.md#2: What Is Covered)"
+        },
+        {
+            "id": "q12",
+            "answer": "No, the customer in ticket 004 was not covered for the cracked screen on their Nova Watch. The cracked glass is classified as **physical damage**, which is NOT covered under the standard 1-year warranty (source: support_tickets\\ticket_004.md)."
+        },
+        {
+            "id": "q13",
+            "answer": "According to the context, TechNova handled the lost laptop shipment in ticket #003 as follows:\n\n1. Reshipped a replacement laptop via overnight shipping at no extra cost.\n2. Refunded the $14.99 express shipping fee as compensation.\n\nAdditionally, it is noted that this is now standard practice for any package lost mid-route, and TechNova will file the carrier claim themselves to avoid inconveniencing the customer further."
+        },
+        {
+            "id": "q14",
+            "answer": "TechNova is headquartered in Austin, Texas, and it was founded in 2018. (source: company\\about.md)"
+        },
+        {
+            "id": "q15",
+            "answer": "According to the provided context, the phone number for NovaCare+ priority support is: 1-800-NOVA-CARE."
+        },
+        {
+            "id": "q16",
+            "answer": "I am sorry, but I don't have that information in my knowledge base."
+        },
+        {
+            "id": "q17",
+            "answer": "According to the provided context, the Nova Tablet 11 with 256GB Wi-Fi costs $579.\n\nThe stylus for the Nova Tablet 11 is referred to as the \"Nova Pen 2\". (source: products\\nova_tablet.md)"
+        },
+        {
+            "id": "q18",
+            "answer": "The power output of the Nova Sound Max speaker is 90W. (source: products\\nova_speaker.md)"
+        },
+        {
+            "id": "q19",
+            "answer": "TechNova offers financing options through Klarna and Affirm for installment plans (US only, qualifying orders)."
+        },
+        {
+            "id": "q20",
+            "answer": "To force restart your Nova Phone X1 that won't turn on, press and hold the Power + Volume Down buttons simultaneously for 10 seconds. (source: faqs\\troubleshooting.md)"
+        },
+        {
+            "id": "q21",
+            "answer": "TechNova guarantees software updates for at least 5 years from the product's launch date. (source: faqs\\software_updates.md)"
+        },
+        {
+            "id": "q22",
+            "answer": "According to the context provided, TechNova does not ship to Russia (suspended since 2022). (source: policies\\shipping_policy.md#8)"
+        },
+        {
+            "id": "q23",
+            "answer": "According to the provided context, the minimum age to create a TechNova account is **13 years old** (Source: policies\\terms_of_service.md #1)."
+        },
+        {
+            "id": "q24",
+            "answer": "I am sorry, but I don't have that information in my knowledge base."
+        },
+        {
+            "id": "q25",
+            "answer": "I am sorry, but I don't have that information in my knowledge base."
+        },
+        {
+            "id": "q26",
+            "answer": "According to the context, the root cause of the stylus issue in ticket #005 was a known issue with NovaOS Tab 3 version 3.4.1 that affected a subset of stylus drivers.\n\nThe resolution involved walking the customer through manually checking for updates (Settings > System > Software Update > Check Now) and installing the hotfix (version 3.4.2), which restored full functionality to the stylus after restarting both the tablet and pen."
+        },
+        {
+            "id": "q27",
+            "answer": "According to the context provided, yes, the warranty on a Nova Laptop is honored internationally. The customer was initially told that the US warranty was \"not honored\" by the EU support team, but it was later determined that this was incorrect and that TechNova provides an **International Limited Warranty** on all laptops.\n\n(source: support_tickets\\ticket_008.md)"
+        },
+        {
+            "id": "q28",
+            "answer": "According to the provided context, TechNova aims to achieve carbon-neutrality across its entire supply chain by **2030**. (source: company\\sustainability.md)"
+        },
+        {
+            "id": "q29",
+            "answer": "According to the provided context, TechNova employees receive an **employee discount of 30%** off all Nova products. (source: company\\careers.md)"
+        }
+    ]
+}
